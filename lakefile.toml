@@ -1,0 +1,8 @@
+name = "MulticolorOverlapRamsey"
+defaultTargets = ["BeyondKimLiuRamsey2026", "SimultaneousMulticolorOverlaps2026"]
+
+[[lean_lib]]
+name = "BeyondKimLiuRamsey2026"
+
+[[lean_lib]]
+name = "SimultaneousMulticolorOverlaps2026"

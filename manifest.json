@@ -1,0 +1,63 @@
+{
+  "schema": "multicolor-overlap-ramsey-bounds-manifest-v1",
+  "hash_algorithm": "sha256",
+  "file_count": 11,
+  "total_bytes": 6637602,
+  "files": [
+    {
+      "path": "audit_lean_axioms.py",
+      "size_bytes": 7076,
+      "sha256": "968ac71f025d2ee7bb50f98d2fc1bc338b22edf8fba90e78043c7da21b49fa06"
+    },
+    {
+      "path": "BeyondKimLiuRamsey2026.lean",
+      "size_bytes": 39847,
+      "sha256": "2d8e34752f0f23c746941aad16441c842b1a10115379964bb379c228a647919a"
+    },
+    {
+      "path": "CERT_BEYOND_KIM_LIU_2026.json",
+      "size_bytes": 1272487,
+      "sha256": "3a12754eb0767b9611972c0ac6fb573e30c599f8761ca5fd2b33822c4071f30a"
+    },
+    {
+      "path": "CERT_MULTICOLOR_SIMULTANEOUS_OVERLAPS_2026.json",
+      "size_bytes": 2830025,
+      "sha256": "624a97a8b44dffed80febdc863ce59faea620677d1429f5600beabcf61e26aac"
+    },
+    {
+      "path": "CERT_UNIVERSAL_S_OVERLAP_1D_2026.json",
+      "size_bytes": 2334049,
+      "sha256": "77873a433a6c6f9c70c4fd9dcfa7084b538229f05ca9f73a9c89bf2434b23155"
+    },
+    {
+      "path": "lakefile.toml",
+      "size_bytes": 219,
+      "sha256": "9a05491e9d234380bfb93e065ef4dac7220317b0c23144e7960cb0546b07301b"
+    },
+    {
+      "path": "lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "SimultaneousMulticolorOverlaps2026.lean",
+      "size_bytes": 60775,
+      "sha256": "bf86690bd26dce058f4185658c3a7f7ad07016305731f67f00db2aec1e731c23"
+    },
+    {
+      "path": "verify_all.py",
+      "size_bytes": 280,
+      "sha256": "36a4408d48853f406133b1dc8524899f39c8af46671b378ae6b6cff09fa60952"
+    },
+    {
+      "path": "verify_beyond_kim_liu_2026.py",
+      "size_bytes": 35824,
+      "sha256": "0a0187ee93c193306c563495df30cfe94c543951729ab25cf41f37b24face2fb"
+    },
+    {
+      "path": "verify_multicolor_simultaneous_overlaps_2026.py",
+      "size_bytes": 56995,
+      "sha256": "b33a7dde6b4abfc20ef27b69743172ea9184fd9982126d8766d9db5ee20dae1c"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "multicolor-overlap-ramsey-bounds: Multicolor Simultaneous Subset-Overlap Theory, Zero-Mesh Farkas–Voronoi Envelopes, and Weighted-Book Ramsey Certificates (v1.0.0)",
+  "upload_type": "software",
+  "description": "<p>Self-contained, zero-float research package developing <strong>Multicolor Simultaneous Subset-Overlap Theory</strong>, <strong>Bipartite Degree-Cap &amp; Ordered-Rank Pigeonhole Filtering</strong>, <strong>Gibbs Free-Target Entropy Cancellation</strong>, and <strong>Zero-Mesh Star-Free Farkas–Voronoi Concave Envelopes</strong> to certify exponential multicolor diagonal and all-tuple off-diagonal Ramsey upper-bound improvements beyond Kim &amp; Liu (<code>arXiv:2612.22375</code>).</p><ul><li><strong>Tier-1 Lean 4.35.0 Algebraic, Combinatorial &amp; Kernel Certificate Core:</strong> Two <code>Init</code>-only modules (<code>SimultaneousMulticolorOverlaps2026.lean</code> and <code>BeyondKimLiuRamsey2026.lean</code>; 1,714 lines, 32 exported theorems, 191 kernel <code>.thmInfo</code> declarations audited via <code>Lean.collectAxioms</code> with 75 <code>[]</code>, 116 standard, and 0 forbidden axioms) proving 25 discrete SOS, LP-duality, degree-cap, Gibbs-cancellation, rearrangement, slab-convexity, core-potential, and <code>C_5</code> spectral-obstruction lemmas alongside 7 <code>by decide</code> rational kernel certificates (including the 0-axiom rational-chain certificate <code>checkR3Below24Cert = true</code> for <code>23.9745^k</code> and <code>3.526^k</code>). End-to-end <code>SimpleGraph</code>/<code>EdgeColoring</code> formalizations live separately in companion repository <code>ysmouhib/kim-liu-ramsey-lean4</code>.</li><li><strong>Tier-3 Zero-Float Python <code>Fraction</code> Certificates (6.64 MB, 12 Gates, 12 Live Tamper Tests):</strong> Certifies 21 globally valid 1D <code>s</code>-overlap kernels across 27,133 exact rational intervals; 3,623 5-layer simultaneous-overlap profile rows yielding <code>R_2(k) &le; 3.3519^k</code>, <code>R_3(k) &le; 23.0204^k</code>, <code>R_4(k) &le; 236.3960^k</code>, and <code>R_5(k) &le; 3088.1200^k &lt; 3125^k</code> with zero descent and zero target-page windows; a 54-cell zero-mesh star-free Farkas–Voronoi concave envelope for all <code>(k_1, k_2, k_3) &isin; N^3</code> (diagonal <code>23.6305^k</code>); and a 2,575-node single-book/core-descent proof DAG (<code>3.47049^k</code> zero-descent slabs, <code>3.46312^k</code> core descent).</li></ul>",
+  "creators": [
+    {
+      "name": "Mouhib, Younes",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "multicolor Ramsey numbers",
+    "simultaneous subset overlaps",
+    "weighted book algorithm",
+    "Farkas-Voronoi concave envelopes",
+    "Lean 4",
+    "zero-float certificates",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.22375",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-22"
+}

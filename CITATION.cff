@@ -1,0 +1,96 @@
+cff-version: 1.2.0
+title: "multicolor-overlap-ramsey-bounds: Multicolor Simultaneous Subset-Overlap Theory, Zero-Mesh Farkas-Voronoi Envelopes, and Weighted-Book Ramsey Certificates"
+message: "If you use these Lean 4 theorems, zero-float rational certificates, or multicolor overlap verifiers, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/multicolor-overlap-ramsey-bounds"
+url: "https://github.com/ysmouhib/multicolor-overlap-ramsey-bounds"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+keywords:
+  - multicolor Ramsey numbers
+  - simultaneous subset overlaps
+  - weighted book algorithm
+  - Farkas-Voronoi concave envelopes
+  - Lean 4
+  - zero-float certificates
+  - combinatorics
+references:
+  - type: article
+    title: "A combinatorial problem in geometry"
+    authors:
+      - family-names: Erdős
+        given-names: Paul
+      - family-names: Szekeres
+        given-names: George
+    journal: "Compositio Mathematica"
+    volume: 2
+    start: 463
+    end: 470
+    year: 1935
+  - type: article
+    title: "An exponential improvement for diagonal Ramsey"
+    authors:
+      - family-names: Campos
+        given-names: Marcelo
+      - family-names: Griffiths
+        given-names: Simon
+      - family-names: Morris
+        given-names: Robert
+      - family-names: Sahasrabudhe
+        given-names: Julian
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2303.09521"
+  - type: article
+    title: "Upper bounds for multicolour Ramsey numbers"
+    authors:
+      - family-names: Balister
+        given-names: Paul
+      - family-names: Bollobás
+        given-names: Béla
+      - family-names: Campos
+        given-names: Marcelo
+      - family-names: Griffiths
+        given-names: Simon
+      - family-names: Hurley
+        given-names: Eoin
+      - family-names: Morris
+        given-names: Robert
+      - family-names: Sahasrabudhe
+        given-names: Julian
+      - family-names: Tiba
+        given-names: Marius
+    journal: "Journal of the American Mathematical Society"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2410.17197"
+  - type: article
+    title: "Reading books with weights improves Ramsey upper bounds"
+    authors:
+      - family-names: Kim
+        given-names: Jaehoon
+      - family-names: Liu
+        given-names: Hong
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2612.22375"
+abstract: >-
+  Self-contained, zero-float research package developing Multicolor Simultaneous
+  Subset-Overlap Theory, Bipartite Degree-Cap Filtering, Ordered-Rank Bounded-Sum
+  Pigeonhole, Gibbs Free-Target Entropy Cancellation, and Zero-Mesh Star-Free
+  Farkas-Voronoi Concave Envelopes to certify exponential multicolor Ramsey improvements
+  beyond Kim and Liu (arXiv:2612.22375): R_3(k) <= 23.0204^k, R_4(k) <= 236.3960^k,
+  R_5(k) <= 3088.1200^k < 5^5 = 3125^k (with zero descent and zero target windows), plus
+  a 54-cell zero-mesh concave envelope covering all (k_1, k_2, k_3) in N^3 (diagonal
+  23.6305^k). Combines 32 Init-only Lean 4.35.0 theorems (191 kernel thmInfo declarations,
+  0 forbidden axioms) with 6.64 MB of AST-audited zero-float Python Fraction certificates
+  interfacing with the weighted-book / extremal-weight Gram induction framework.
