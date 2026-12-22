@@ -4,10 +4,11 @@
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean-toolchain)
 [![Verifier](https://img.shields.io/badge/verifier-Python%203.11%2B%20stdlib%20zero--float-brightgreen.svg)](verify_all.py)
 [![Manifest](https://img.shields.io/badge/manifest-11%20SHA--256%20files-007ec6.svg)](manifest.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25538926-007ec6.svg)](https://doi.org/10.5281/zenodo.25538926)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Author:** Younes Mouhib (Independent Researcher · `ysmouhib@gmail.com`)  
-**Companion End-to-End `SimpleGraph` Lean 4 Formalization:** [`ysmouhib/kim-liu-ramsey-lean4`](https://github.com/ysmouhib/kim-liu-ramsey-lean4) (`3.628^k`, `3.546^k`, `3.499^k`, `24.24^k`, `24.13^k`, `249.23^k`, `248.50^k`)
+**Companion End-to-End `SimpleGraph` Lean 4 Formalization:** [`ysmouhib/kim-liu-ramsey-lean4`](https://github.com/ysmouhib/kim-liu-ramsey-lean4) ([`10.5281/zenodo.25538915`](https://doi.org/10.5281/zenodo.25538915); `3.628^k`, `3.546^k`, `3.499^k`, `24.24^k`, `24.13^k`, `249.23^k`, `248.50^k`)
 
 Self-contained, zero-float research package developing **Multicolor Simultaneous Subset-Overlap Theory**, **Bipartite Degree-Cap & Ordered-Rank Pigeonhole Filtering**, **Gibbs Free-Target Entropy Cancellation**, and **Zero-Mesh Star-Free Farkas–Voronoi Concave Envelopes** to certify exponential improvements across multicolor diagonal and all-tuple off-diagonal Ramsey numbers beyond Jaehoon Kim & Hong Liu's weighted-book framework (*"Reading books with weights improves Ramsey upper bounds"*, [`arXiv:2612.22375`](https://arxiv.org/abs/2612.22375)).
 
@@ -81,4 +82,4 @@ See [`docs/BLUEPRINT.md`](docs/BLUEPRINT.md) for the complete architecture diagr
 
 - **Multicolor Upper Bounds:** Improves Erdős–Szekeres (1935: $27^k / 256^k / 3125^k$), Balister et al. (*JAMS* 2026, `arXiv:2410.17197`: $(27 - 10^{-52})^k$), and Kim & Liu (`arXiv:2612.22375`: $24.24^k / 249.23^k / > 3125^k$) by **`-1.22` / `-12.83` / `-36.88`** with zero descent steps and zero target-page windows, alongside contemporary single-book multicolor explorations (e.g., Müller `24.10^k / 244.5^k / 3115^k` and Luxfeier's nested-window/descent single-book drafts).
 - **2-Color Simultaneous-Overlap Context:** For $r = 2$, simultaneous two-neighborhood + PSD induction on Hexagon — led by Sukhatankar (extending down to `2.9921^k` in Swarm Math) and Grenfell (`2.9825^k`) — holds the 2-color record ahead of single-book weighted descent. This package bridges the simultaneous-overlap paradigm into **multicolor Ramsey theory ($r \ge 3$)** alongside the first uniform zero-mesh all-tuple 3-color concave envelope.
-- **License & Citation:** Released under the [MIT License](LICENSE). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+- **License & Citation:** Released under the [MIT License](LICENSE). Zenodo Concept DOI: [`10.5281/zenodo.25538926`](https://doi.org/10.5281/zenodo.25538926) (`v1.0.0` DOI: [`10.5281/zenodo.25538927`](https://doi.org/10.5281/zenodo.25538927)). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
